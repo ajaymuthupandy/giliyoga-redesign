@@ -1,0 +1,56 @@
+{
+  "site": "giliyoga",
+  "originalUrl": "https://www.giliyoga.com/",
+  "originalDomain": "giliyoga.com",
+  "siteType": "single-page",
+  "industry": "yoga-and-boutique-accommodation",
+  "autoDeploy": false,
+  "homePageLocked": false,
+  "fonts": {
+    "logoFont": "Orpheus Pro",
+    "allowed": ["Orpheus Pro"],
+    "maxFamilies": 1
+  },
+  "colours": {
+    "brand": ["#4a2d29", "#f3ebdd"],
+    "maxBrandColours": 2
+  },
+  "header": {
+    "behaviour": "sticky",
+    "navMinPx": 16
+  },
+  "layout": {
+    "maxSideMarginPx": 56,
+    "maxSectionPaddingPx": 64,
+    "maxFooterVh": 0.4,
+    "footerFitsWithLastSection": true,
+    "sectionsFitOneScreen": "single-page",
+    "exemptSelectors": []
+  },
+  "content": {
+    "copy": "short",
+    "allowEyebrows": false,
+    "allowNumberLabels": false
+  },
+  "motion": {
+    "scrollAnimations": "subtle",
+    "allowPinnedSections": false,
+    "allowCursorEffects": false,
+    "heroVideoControls": false
+  },
+  "images": {
+    "allowGeneratedImages": false
+  },
+  "design": {
+    "primary": "#13 Contemporary Editorial",
+    "supporting": ["#16 3D / Spatial UI"],
+    "layout": ["#62 Asymmetric Grid Design", "#65 Immersive Full-Screen"],
+    "interaction": ["#71 Micro-interaction-Driven UI"]
+  },
+  "notes": [
+    "Eight independent clipped WebGL photo scenes mount during initial page load; no shared fixed canvas, pinning, or scroll-jacking.",
+    "Original Orpheus Pro regular and bold webfonts are self-hosted; italic styling is disabled throughout the site.",
+    "Original Gili Yoga photo compositions remain unchanged during scrolling; only explicit section controls change selected images.",
+    "Section bottom padding is removed site-wide so image containers and content frames meet the next section without empty bands."
+  ]
+}

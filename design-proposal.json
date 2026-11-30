@@ -1,0 +1,27 @@
+{
+  "site": "giliyoga",
+  "industry": "yoga-and-boutique-accommodation",
+  "style": {
+    "primary": "#13 Contemporary Editorial",
+    "supporting": ["#16 3D / Spatial UI"],
+    "layout": ["#62 Asymmetric Grid Design", "#65 Immersive Full-Screen"],
+    "interaction": ["#71 Micro-interaction-Driven UI"]
+  },
+  "fonts": ["Orpheus Pro"],
+  "palette": ["#4a2d29", "#f3ebdd"],
+  "hero": "high-contrast cacao editorial cover with an oversized regular-serif headline, dense practical information and a rectangular original-photo collage",
+  "sections": [
+    "dark editorial cover with photo collage and visit actions",
+    "dense class timetable, pricing and visitor guidance",
+    "four-card class-style matrix with original photography",
+    "teacher profile workspace with portraits and teaching focus",
+    "accommodation explorer with feature thumbnails and real details",
+    "review reading room with guest selector",
+    "FAQ library with photo and contact support",
+    "arrival information, island photos and compact footer"
+  ],
+  "motifs": ["rectangular original-photo frames", "editorial rules", "dense island field-journal grids"],
+  "components": ["SceneFrame", "ClassPlanner", "StyleMatrix", "TeacherProfile", "StayExplorer", "ReviewLibrary", "FaqLibrary"],
+  "header": "sticky ivory, original Orpheus Pro wordmark left, eight anchor links with contained active states",
+  "footer": "compact cacao editorial footer with aligned wordmark, anchor links, contact and social links"
+}
