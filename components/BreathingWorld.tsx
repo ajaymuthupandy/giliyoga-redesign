@@ -285,7 +285,7 @@ export function BreathingWorld({ variant, selected, active, onSelect }: WorldPro
     <Canvas
       shadows
       dpr={[1, 1.5]}
-      frameloop={active ? "always" : "never"}
+      frameloop="demand"
       camera={{ position: [0, 0.15, 9], fov: 42 }}
       gl={{ antialias: true, alpha: false, powerPreference: "high-performance" }}
       aria-hidden="true"
