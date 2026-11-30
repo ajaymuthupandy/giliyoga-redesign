@@ -66,7 +66,7 @@ function PhotoCard({
   );
 }
 
-function PhotoBackdrop({ src }: { src: string }) {
+function PhotoBackdrop({ src, full = false }: { src: string; full?: boolean }) {
   const texture = useTexture(src);
   const backdrop = useMemo(() => texture.clone(), [texture]);
   useEffect(() => {
@@ -86,7 +86,7 @@ function PhotoBackdrop({ src }: { src: string }) {
   }
 
   return (
-    <mesh position={[0, 0, -3.4]}>
+    <mesh position={[0, 0, full ? 0 : -3.4]}>
       <planeGeometry args={[10.8, 7.5]} />
       <meshBasicMaterial map={backdrop} toneMapped={false} />
     </mesh>
@@ -227,8 +227,7 @@ function backdropFor(variant: SceneVariant, selected: number) {
 function World({ variant, selected, onSelect }: Omit<WorldProps, "active">) {
   return (
     <group position={[0, 0.15, 0]}>
-      <PhotoBackdrop src={backdropFor(variant, selected)} />
-      {variant === "home" ? <HomeScene /> : null}
+      <PhotoBackdrop src={backdropFor(variant, selected)} full={variant === "home"} />
       {variant === "classes" ? <ClassesScene selected={selected} onSelect={onSelect} /> : null}
       {variant === "styles" ? (
         <PhotoDeck

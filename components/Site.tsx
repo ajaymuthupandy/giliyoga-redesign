@@ -182,17 +182,16 @@ export function Site() {
                 <a href="#classes" className="button button-light" onClick={(event) => handleAnchor(event, "classes")}>Explore classes <ArrowRight aria-hidden="true" /></a>
                 <a href="#stay" className="text-link" onClick={(event) => handleAnchor(event, "stay")}>Stay with us <ArrowRight aria-hidden="true" /></a>
               </div>
+              <aside className="hero-booking">
+                <strong>200k</strong>
+                <span>IDR per person</span>
+                <p>No advance booking needed. Sign in 10 minutes before class.</p>
+              </aside>
               <div className="hero-essentials">
                 <span>Daily yoga classes</span><span>All levels welcome</span><span>Gili Trawangan</span>
               </div>
             </div>
             <SceneFrame variant="home" image="/media/garden.webp" imageAlt="Gili Yoga’s tropical garden shala" className="hero-scene" />
-            <aside className="hero-booking">
-              <strong>200k</strong>
-              <span>IDR per person</span>
-              <p>No advance booking needed for daily classes. Sign in at the front office 10 minutes before class.</p>
-              <a href="#classes" onClick={(event) => handleAnchor(event, "classes")}>Plan your visit <ArrowRight aria-hidden="true" /></a>
-            </aside>
           </div>
         </section>
 
